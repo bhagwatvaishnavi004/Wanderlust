@@ -331,3 +331,24 @@ color: #222222;
         margin-top: 0.4rem;
     }
 }
+
+
+.starability-slot{
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+.starability-slot label{
+    flex-shrink: 0;
+}
+
+@media(max-width:576px){
+    .starability-slot{
+        gap: 2px;
+
+    }
+    .starability-slot label{
+        transform:scale(0.85);
+        transform-origin: left center;
+    }
+}
